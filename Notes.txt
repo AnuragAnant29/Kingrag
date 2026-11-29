@@ -1,21 +1,39 @@
-🎉 What's New in Extreme AI Voice Typer Version 5.1 Final
+🎉 What's New in Version 5.2 Final
 
-This update gives you a smarter way to fix misheard words, brings back a button many of you asked for, and makes Direct AI Voice Dictation more reliable.
+Faster, cleaner and smarter Direct AI Voice Dictation, plus a new Undo feature.
 
-✨ New Features:
+🚀 New Features:
 
-1. Teach Correction (Experimental): Did the AI write a name or a word wrong? Now you can fix it right away. Open the "What do you want to do?" menu and tap "Teach Correction (Experimental)", or choose it as your Extension Startup Action. Your last dictated text opens in a correction screen. Correct the wrong word, press "Save Correction", and the extension replaces the wrong word with the correct one in your text box.
+1. Undo Last Typing: Typed something by mistake? Open the "What do you want to do?" menu and tap "Undo Last Typing", or just say "Undo" or "Undo last". The text typed last is removed from the text box. Say it again to remove the one before it. Undo also works in Direct AI Voice Dictation.
 
-2. Easy Editing with Split Options: In the Teach Correction screen you can choose how the text is shown. "Custom" is selected by default and shows the whole text in one box, exactly as it is. Choose "Words", "Sentences" or "Characters" to split the text into a list. Then tap the part you want and edit only that part. This makes it much easier to fix a single word inside a long text.
+2. AI Polish Mode (Direct AI Settings): Turn this switch ON and the AI removes repeated words, stutters, filler words and broken sentences, and types clean, polished text with the same meaning. Turn it OFF to type exactly what you spoke.
 
-3. Auto-Add to Word Dictionary: A new switch in the Teach Correction screen, "Automatically add corrected words to Word Dictionary", is ON by default. When it is ON, every word you correct is also saved in your Word Dictionary, so the extension writes it correctly next time without any extra work. Turn it OFF for text correction only: the wrong word is corrected in your text box, but nothing is saved in the Word Dictionary.
+3. Teach Correction (Experimental): When you correct a wrong word, it is now replaced with the correct word right in your text box. A new switch, "Automatically add corrected words to Word Dictionary", lets you choose whether the correction is also saved in the Word Dictionary. This feature is still experimental, so please share your feedback.
 
-4. Get API Key Button Is Back: The "Get API Key" button has been added again in AI Settings for Gemini, Groq and OpenRouter. Tap it to open the website where you can create your API key.
+⚡ Faster and More Reliable Direct AI:
 
-🛠️ Bug Fixes:
+4. Instant Backup Model: If a model is slow to reply, a backup model now starts working in parallel without waiting for the first one to fail. Whichever gives a correct answer first is typed, so you never get duplicate text.
 
-5. No More Overlapping Recordings in Direct AI Voice Dictation: Earlier, you could start a new recording while the previous one was still being processed. This is fixed. If you try now, the extension says "Still processing, please wait." and you can record again only after the previous recording is finished. "Process last recording" is protected in the same way.
+5. Slow Models Remembered: A model that was slow or failed is moved to the back of the list for 10 minutes, so your next dictation does not wait for it again.
 
-6. Other Fixes: We fixed some more minor bugs and made small improvements for a smoother and more stable experience.
+6. Smarter Silence Removal: Silence at the start and end of your recording is now removed before sending it to the AI. This makes processing quicker and avoids made-up words. Quiet speech is protected with extra safety margins.
 
-💬 Got feedback or a feature request? We would love to hear from you! Reach out directly through WhatsApp or the feedback form in General Settings > HELP AND SUPPORT.
+7. Lighter Context: Only the text around your cursor is sent to the AI instead of the whole text box, for faster and more focused results.
+
+8. New Models: gemini-2.5-flash and gemini-2.5-flash-lite are added, and gemini-3.5-transcribe is added at the bottom for testing.
+
+✨ Fixes:
+
+9. Word Dictionary now works when you use "Process last recording" or "Process previous recording". Corrected words are no longer typed wrong again.
+
+💬 Got feedback or a feature request?
+We would love to hear from you!
+Reach out directly through WhatsApp or the feedback form in General Settings,
+HELP AND SUPPORT.
+
+💖 Love the extension?
+Please consider supporting the developer by making a donation from the HELP AND SUPPORT menu.
+Your support helps us make this extension even better and add more awesome features!
+
+Update now and experience the smartest version of Extreme AI Voice Typer yet!
+Developed by Anurag Anant.
