@@ -1,30 +1,22 @@
-🎉 What's New in Version 5.2 Final
+🎉 What's New in Version 5.3 Final
 
-Faster, cleaner and smarter Direct AI Voice Dictation, plus a new Undo feature.
+✨ What's New:
 
-🚀 New Features:
+1. Gemini 4 Hydrogen model added to Direct AI Voice Dictation.
 
-1. Undo Last Typing: Typed something by mistake? Open the "What do you want to do?" menu and tap "Undo Last Typing", or just say "Undo" or "Undo last". The text typed last is removed from the text box. Say it again to remove the one before it. Undo also works in Direct AI Voice Dictation.
+2. Check for Model Update now works in Direct AI. It finds the latest free models, including newer versions like Helium, tests each one with your API key, and adds only the models that really work. When a newer version is added, the older one is removed. Heavy models are never added.
 
-2. AI Polish Mode (Direct AI Settings): Turn this switch ON and the AI removes repeated words, stutters, filler words and broken sentences, and types clean, polished text with the same meaning. Turn it OFF to type exactly what you spoke.
+3. Add Custom Model is now available in Direct AI. The app first checks that the model supports Direct AI Voice Dictation and is a latest model, and adds it only then.
 
-3. Teach Correction (Experimental): When you correct a wrong word, it is now replaced with the correct word right in your text box. A new switch, "Automatically add corrected words to Word Dictionary", lets you choose whether the correction is also saved in the Word Dictionary. This feature is still experimental, so please share your feedback.
+4. Better accuracy in Universal Conversion Mode: English words are typed in Roman letters, and sentences in your language are no longer typed fully in Roman.
 
-⚡ Faster and More Reliable Direct AI:
+5. Long recordings are now processed more accurately.
 
-4. Instant Backup Model: If a model is slow to reply, a backup model now starts working in parallel without waiting for the first one to fail. Whichever gives a correct answer first is typed, so you never get duplicate text.
+6. Your chosen model now always starts first, and Gemini 3.1 Flash-Lite is used only when you select it yourself.
 
-5. Slow Models Remembered: A model that was slow or failed is moved to the back of the list for 10 minutes, so your next dictation does not wait for it again.
+7. Fixed the "Processing with" message being repeated several times.
 
-6. Smarter Silence Removal: Silence at the start and end of your recording is now removed before sending it to the AI. This makes processing quicker and avoids made-up words. Quiet speech is protected with extra safety margins.
-
-7. Lighter Context: Only the text around your cursor is sent to the AI instead of the whole text box, for faster and more focused results.
-
-8. New Models: gemini-2.5-flash and gemini-2.5-flash-lite are added, and gemini-3.5-transcribe is added at the bottom for testing.
-
-✨ Fixes:
-
-9. Word Dictionary now works when you use "Process last recording" or "Process previous recording". Corrected words are no longer typed wrong again.
+📌 Previous Version (5.2): Undo Last Typing, AI Polish Mode, Teach Correction (Experimental), instant backup model, smarter silence removal, and Word Dictionary now working with "Process last recording".
 
 💬 Got feedback or a feature request?
 We would love to hear from you!
